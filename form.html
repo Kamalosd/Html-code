@@ -1,0 +1,83 @@
+
+<html >
+     <head>
+    
+     <title> form </title>
+     </head>
+<body >
+    <h1> registration form </h1>
+   
+      <form>
+        
+         <div>
+         <label for="fullname">  name: </label> <! for att. ar sahaje bole debo level ar udeso ta ki then level ar modhe ki txt dekabo bole debos>
+         <input type="text" name="fullname" id="fullname" required  readonly placeholder="usernm"> <!input tag txt field toiri korchi>
+        </div> <br> <!required dile ota obosoi fill up korte hobe na hole submit hobe na>
+        <div>      <!readonly dile only read krte pRBO VLUE DITE PARBO NA>
+            <label for="email">  email: </label> <! for att. ar sahaje bole debo level ar udeso ta ki then level ar modhe ki txt dekabo bole debos>
+            <input type="email" name="email" id="email"> <!input tag txt field toiri korchi>
+           </div><br>
+            
+           <div>
+            <label for="password"> password: </label> <! for att. ar sahaje bole debo level ar udeso ta ki then level ar modhe ki txt dekabo bole debos>
+            <input type="password" name="password" id="password" placeholder="password"> <!input tag txt field toiri korchi>
+           </div><br>
+           
+           <div>
+            <label for="dob">  date of birth: </label> <! for att. ar sahaje bole debo level ar udeso ta ki then level ar modhe ki txt dekabo bole debos>
+            <input type="date" name="dob" id="dob"> <!input tag txt field toiri korchi>
+           </div><br>
+            
+             
+           <div>
+               <label for="photo"> choose your photo: </label> <! for att. ar sahaje bole debo level ar udeso ta ki then level ar modhe ki txt dekabo bole debos>
+               <input type="file" name="photo" id="photo"> <!input tag txt field toiri korchi .nm .id ja icha nm dea jai>
+              </div><br>
+
+                
+           <div>
+               <label for="gender">  gender: </label> <! for att. ar sahaje bole debo level ar udeso ta ki then level ar modhe ki txt dekabo bole debos>
+               <input type="radio" name="gender" id="gender" value="female"> female<!input tag txt field toiri korchi.value att na use korleo hbe>
+               <input type="radio" name="gender" id="gender" value="male"> male<!input tag txt field toiri korchi.value att na use korleo hbe>
+              </div><br> <!jodi nm ta soria ni tahole mle &fmle 2 toi aksathe select kra jbea>
+           
+           
+            
+                    
+           <div>
+               <label for="religion">  religion: </label> <! for att. ar sahaje bole debo level ar udeso ta ki then level ar modhe ki txt dekabo bole debos>
+               <input type="checkbox" name="religion" id="hindu" value="hindu">hindu <!input tag txt field toiri korchi.value att na use korleo hbe>
+               <input type="checkbox" name="religion" id="muslimr" value="muslim"> muslim<!input tag txt field toiri korchi.value att na use korleo hbe>
+              </div><br><! chbox a aker odik option select kra jai radio te only 1>
+           
+              <div>
+               <label for="department"> department: </label>
+               <select name="department"> <! dropdown menu r jono select tag.select atg ar nam dite pari ata optional>
+                    <option value="cse"> CSE</option> <! keu jokon ata select krbe ki vlue pbe seta akane bole dite pri>
+                    <option value="ece" selected> ece</option><! selected mne initialy eee select hoia takbe>
+                    <option value="eee"> eee</option>
+                </select>
+              </div>
+              
+                 
+           <div>
+            <label for="message">message: </label><br> <! for att. ar sahaje bole debo level ar udeso ta ki then level ar modhe ki txt dekabo bole debos>
+           <textarea cols="22" rows="11"> </textarea>
+           </div><br>
+           
+           <div>
+            <input type="submit" value="register" disabled> <!button,input tag use krte pri. jokon submit krbo ja data ace backand a patate prbo>
+            <input type="reset" value="clear"> <!cleae dile sob clear hoi jbe ja vlue put koreci aber new vlue dite prbo>
+        <!disable dile button ta disable hoia jbe click krte parbo na>
+        </div>
+             
+
+      </form>
+   
+    
+</body>
+
+
+
+
+</html>
